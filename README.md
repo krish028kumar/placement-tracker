@@ -130,28 +130,21 @@ npm test
 ```
 
 The tests use an in-memory MongoDB (it downloads a MongoDB binary on first run). They cover registration, duplicate email, login failure, route protection, validation errors, create/read/update/delete, filtering and search, stats, invalid ids and not-found handling.
-
 ## AI Development Experience (Code0)
 
-I used the Code0 extension in VS Code to understand code, add a test and review code. I checked everything myself before keeping it.
+I used the Code0 extension in VS Code while working on this project. I checked everything myself before keeping it.
 
-### 1. Understanding the login check (auth middleware)
-- **What I asked:** Explain `auth.js` and what happens if the token is missing or wrong.
-- **How it helped:** It explained the steps in simple words: ___
-- **What I checked myself:** I read the code and ___ (tried the API without a token / with a wrong token).
-- **Result:** I understood how the token check works. (I changed nothing / I changed ___)
+### 1. Understanding the auth middleware
+- **What I asked:** Explain `auth.js` and what happens when the token is missing or wrong.
+- **How it helped:** It explained how the token is read from the header and checked.
+- **What I checked myself:** I read the code and (tested the API without a token / compared the explanation with the code).
+- **Result:** I understood how login protection works. I changed nothing.
 
 ### 2. Adding one more test
 - **What I asked:** Write one more test for the applications API.
-- **How it helped:** It wrote a test for ___
-- **What I checked myself:** I ran `npm test`. (All tests passed / One test failed because ___ and I fixed it.)
+- **How it helped:** It wrote a test for (deleting / updating / filtering) applications.
+- **What I checked myself:** I ran `npm test`. (All tests passed / One test failed and I fixed it.)
 - **Result:** The test is added in `server/tests/api.test.js`.
-
-### 3. Reviewing the controller code
-- **What I asked:** Review `applicationController.js` and suggest one small improvement.
-- **How it helped:** It suggested ___
-- **What I checked myself:** I read the suggestion, ___ (applied it / did not apply it because ___), and ran `npm test` again.
-- **Result:** (The code works the same / The code is a bit cleaner because ___)
 
 ## Known Limitations
 
