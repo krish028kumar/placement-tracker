@@ -133,25 +133,25 @@ The tests use an in-memory MongoDB (it downloads a MongoDB binary on first run).
 
 ## AI Development Experience (Code0)
 
-I used the Code0 VS Code extension during development to speed up understanding, debugging and testing. I reviewed and verified everything it produced before keeping it.
+I used the Code0 extension in VS Code to understand code, add a test and review code. I checked everything myself before keeping it.
 
-### 1. [Task title, e.g. Understanding the JWT auth middleware]
-- **Prompt:** [what you asked Code0]
-- **How it helped:** [what Code0 produced or explained]
-- **What I verified independently:** [e.g. tested with a missing token, an expired token and a valid token in Postman]
-- **Outcome:** [what you kept, changed or fixed]
+### 1. Understanding the login check (auth middleware)
+- **What I asked:** Explain `auth.js` and what happens if the token is missing or wrong.
+- **How it helped:** It explained the steps in simple words: ___
+- **What I checked myself:** I read the code and ___ (tried the API without a token / with a wrong token).
+- **Result:** I understood how the token check works. (I changed nothing / I changed ___)
 
-### 2. [Task title, e.g. Writing an additional API test]
-- **Prompt:** [what you asked Code0]
-- **How it helped:** [what Code0 produced]
-- **What I verified independently:** [e.g. ran `npm test` and checked the test fails when the behaviour is broken]
-- **Outcome:** [result]
+### 2. Adding one more test
+- **What I asked:** Write one more test for the applications API.
+- **How it helped:** It wrote a test for ___
+- **What I checked myself:** I ran `npm test`. (All tests passed / One test failed because ___ and I fixed it.)
+- **Result:** The test is added in `server/tests/api.test.js`.
 
-### 3. [Task title, e.g. Refactoring a controller or debugging an issue]
-- **Prompt:** [what you asked Code0]
-- **How it helped:** [what Code0 produced]
-- **What I verified independently:** [how you confirmed nothing broke]
-- **Outcome:** [result]
+### 3. Reviewing the controller code
+- **What I asked:** Review `applicationController.js` and suggest one small improvement.
+- **How it helped:** It suggested ___
+- **What I checked myself:** I read the suggestion, ___ (applied it / did not apply it because ___), and ran `npm test` again.
+- **Result:** (The code works the same / The code is a bit cleaner because ___)
 
 ## Known Limitations
 
